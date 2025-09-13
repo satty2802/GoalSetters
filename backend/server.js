@@ -1,8 +1,11 @@
 const express = require('express');
 const dotenv = require('dotenv').config()
 const port = process.env.PORT || 5000;
-const {errohandler} = require('./middleware/errorMiddleware')
+const {errorHandler} = require('./middleware/errorMiddleware')
+const colors = require('colors')
+const conncectDB = require('./config/db')
 
+conncectDB()
 
 const app = express()
 app.use(express.json())
@@ -10,5 +13,5 @@ app.use(express.urlencoded({extended:false}))
 
 app.use('/api/goals', require('./routes/goalRoutes'))
 
-app.use(errohandler)
+app.use(errorHandler)
 app.listen(port , ()=> console.log(`The server is running on ${port} `))
