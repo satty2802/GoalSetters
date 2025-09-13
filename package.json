@@ -1,0 +1,25 @@
+{
+  "name": "mern_app",
+  "version": "6.25.8",
+  "description": "A powwerful app",
+  "keywords": [
+    "Goals"
+  ],
+  "license": "ISC",
+  "author": "Satyam Dixit",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
